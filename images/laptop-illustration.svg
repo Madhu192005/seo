@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" role="img" aria-labelledby="title description">
+  <title id="title">Laptop illustration</title>
+  <desc id="description">A simple, generic laptop outline used as an illustration, not a product photograph.</desc>
+  <rect width="520" height="340" rx="24" fill="#eaf2fb"/>
+  <rect x="114" y="52" width="292" height="198" rx="14" fill="#0f2942"/>
+  <rect x="128" y="66" width="264" height="170" rx="7" fill="#dbeafe"/>
+  <path d="M75 270h370l-28 25H103z" fill="#1d5fa7"/>
+  <path d="M190 270h140l-8 9h-124z" fill="#93c5fd"/>
+  <circle cx="260" cy="58" r="2" fill="#93c5fd"/>
+</svg>
